@@ -4,11 +4,12 @@ This project is a practical work for the "Object-Oriented Programming" course.
 
 ## Description
 
-The main objective of this practice is to understand the object-oriented programming (OOP) paradigm and create basic class structures with attributes and methods.
+The main objective of this practice is to learn how to create classes and objects in Python, describe classes, and modify their properties and methods.
 
 ## Programs Included
 
-- **`vehicle.py`**: Implements a simple `Vehicle` class with custom attributes (brand, model, year) and methods, demonstrating encapsulation and object instantiation.
+### 1. Vehicle Accounting System (`vehicle.py`)
+Develops a "Vehicle Accounting System". It defines a `Vehicle` class with a constructor `__init__` accepting `max_speed` and `mileage`. It sets a class attribute `color = "Білий"`. It implements `set_seating_capacity()` to dynamically add a seating capacity property and `display_properties()` to safely print attributes using `hasattr()`. Two `Vehicle` objects with different parameters are instantiated and displayed.
 
 ## How to Compile and Run
 
@@ -20,10 +21,17 @@ python3 vehicle.py
 
 ## Example Usage
 
-Example run of **`vehicle.py`**:
+**Task 1 (`vehicle.py`)**
 ```text
-Створено об'єкт Vehicle: Tesla Model S (2024)
-Vehicle starts engine...
+$ python3 vehicle.py
+Характеристики першого автомобіля:
+Швидкість: 200 км/год, Пробіг: 50000 км, Колір: Білий
+Кількість пасажирських місць: 5
+----------------------------------------
+Характеристики другого автомобіля:
+Швидкість: 180 км/год, Пробіг: 75000 км, Колір: Білий
+Кількість пасажирських місць: 4
+----------------------------------------
 ```
 
 ## Contributing
