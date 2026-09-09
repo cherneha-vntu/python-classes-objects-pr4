@@ -34,6 +34,8 @@ $ python3 vehicle.py
 ----------------------------------------
 ```
 
+![Execution demonstration](screenshot1.png)
+
 ## Contributing
 
 Contributions are welcome and appreciated! Here's how you can contribute:
